@@ -1,0 +1,37 @@
+{
+    "geode": "6.1.0",
+    "gd": {
+        "win": "2.2091",
+        "android": "2.2091",
+        "mac": "2.2091",
+        "ios": "2.2091"
+    },
+    "id": "wgatitogd.demon-queue",
+    "name": "Demon Queue",
+    "version": "v1.1.0",
+    "developer": "wGatitoGD",
+    "description": "Manage and track your demon queue.",
+    "dependencies": {
+        "geode.node-ids": ">=v1.23.3"
+    },
+    "settings": {
+        "auto-progress": {
+            "name": "Auto Progress",
+            "description": "Update queued levels using actual normal-mode records saved by Geometry Dash.",
+            "type": "bool",
+            "default": true
+        },
+        "remember-view": {
+            "name": "Remember Filter and Sort",
+            "description": "Restore the last difficulty filter and sort mode when opening the queue.",
+            "type": "bool",
+            "default": true
+        },
+        "hide-completed": {
+            "name": "Hide Completed from Queue",
+            "description": "Show completed demons only in the Completed filter.",
+            "type": "bool",
+            "default": false
+        }
+    }
+}
